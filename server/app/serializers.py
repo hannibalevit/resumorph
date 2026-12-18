@@ -121,3 +121,4 @@ def public_provider_config(
         lastTestError=config.last_test_error if config else None,
         lastTestedAt=config.last_tested_at if config else None,
     )
+

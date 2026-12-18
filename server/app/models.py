@@ -120,3 +120,4 @@ class JobRelatedLinkModel(Base):
     title: Mapped[str | None] = mapped_column(String(500), nullable=True)
     created_at: Mapped[datetime] = mapped_column(DateTime, default=now)
     job_session: Mapped[JobSessionModel] = relationship(back_populates="related_links")
+
